@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aarav Sharma</title>
+<meta name="description" content="Aarav Sharma, AI engineer. Voice agents, language models and research.">
+<link rel="canonical" href="https://aarrraaaavvvvv.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%232a29cf'%3E%3Ccircle cx='16' cy='6' r='3.4'/%3E%3Ccircle cx='11.5' cy='15' r='3.4'/%3E%3Ccircle cx='7' cy='25' r='3.4'/%3E%3Ccircle cx='25' cy='25' r='3.4'/%3E%3C/g%3E%3Ccircle cx='20.5' cy='15' r='3.4' fill='%23e01f3d'/%3E%3C/svg%3E">
+<meta property="og:title" content="Aarav Sharma">
+<meta property="og:description" content="AI engineer. Voice agents, language models and research.">
+<meta property="og:url" content="https://aarrraaaavvvvv.github.io/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=STIX+Two+Text:wght@500;600;700&display=swap">
+<style>
+/* Dots take the four visible lines of hydrogen: indigo, red, cyan, violet. Type is STIX Two, the face of physics papers. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbff,#100e30);--ink:light-dark(#15133f,#eeedff);--soft:light-dark(#55537c,#b3b1dc);--line:light-dark(#d9d8ee,#322f66);--band:light-dark(#2a29cf,#2726a8);
+--d0:light-dark(#2a29cf,#9a9cff);--d1:light-dark(#e01f3d,#ff6670);--d2:light-dark(#0a93b3,#5bd0e6);--d3:light-dark(#8b2fc9,#cb93ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.lead{font-family:"STIX Two Text",Georgia,serif;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:600;letter-spacing:-.015em}
+p{margin:0}canvas{display:block}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--d1);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,18px)}
+button{font:600 16px/1 "Instrument Sans",system-ui,sans-serif;min-height:46px;padding:0 20px;border-radius:23px;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:clip}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;pointer-events:none}.hero a,.hero button{pointer-events:auto}
+nav{display:flex;flex-wrap:wrap;gap:2px 26px;padding-block:14px;font-weight:500}
+nav a{text-decoration:none;min-height:44px;display:grid;place-items:center}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(84px,min(25vw,38vh),330px);line-height:.79;font-weight:700;letter-spacing:-.035em;margin-left:-.03em;padding-block:.1em .14em}
+h1 span{display:table}.on h1{color:transparent}.on h1 ::selection{color:transparent}
+.under{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 7vw;align-items:start;padding-block:10px clamp(40px,6vw,80px)}
+.lead{font-size:clamp(22px,2.5vw,30px);line-height:1.28;font-weight:500}
+.look{display:grid;gap:14px;justify-items:start;color:var(--soft);font-size:16px}.look button{color:var(--ink)}
+.look button:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media(max-width:760px){.under{grid-template-columns:minmax(0,1fr)}nav{gap:0 20px}}
+</style>
+<header class="hero" id="top">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#papers">Papers</a><a href="#contact">Contact</a></nav>
+    <h1><span>Aarav</span> <span>Sharma</span></h1>
+    <div class="under">
+      <p class="lead">I’m an AI engineer in Gurugram. I build voice agents and language model tools, test them hard, and spend my spare time on research and quantum computing.</p>
+      <div class="look">
+        <button id="look" type="button" hidden>Look away</button>
+        <p id="say">My name is made of particles. In quantum physics, particles act like a wave until someone looks.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+#work{border-top:1px solid var(--line);padding-top:clamp(48px,7vw,96px)}
+.show{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:0 6vw}
+.stage{position:sticky;top:0;height:min(100vh,860px);display:grid;grid-template-rows:minmax(0,1fr) auto;padding-block:4vh;order:2}
+.stage canvas{width:100%;height:100%}
+#cap{color:var(--soft);font-size:16px;min-height:3.2em;max-width:44ch;margin-inline:auto;text-align:center;text-wrap:balance}
+.item{min-height:min(82vh,700px);display:grid;align-content:center;gap:16px;padding-block:32px}
+.item h3{font-size:clamp(28px,3.3vw,42px);line-height:1.08;font-weight:600;letter-spacing:-.01em}
+.item p{max-width:50ch}.item .with{color:var(--soft);font-size:16px}
+.item a{font-weight:600;justify-self:start;padding-block:9px}
+@media(max-width:760px){.show{grid-template-columns:minmax(0,1fr)}
+.stage{order:0;height:min(46vh,380px);background:var(--bg);z-index:1;padding-block:10px 8px;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);border-bottom:1px solid var(--line)}
+#cap{font-size:14px;line-height:1.4;min-height:2.8em}.item{min-height:min(58vh,440px);align-content:start;padding-block:36px}}
+</style>
+<main>
+<section id="work">
+  <div class="wrap">
+    <h2>Things I’ve built</h2>
+    <div class="show">
+      <div class="stage"><canvas id="stage" role="img" aria-labelledby="cap"></canvas><p id="cap">Ninety bars, one for each call it held at once.</p></div>
+      <div id="items">
+        <article class="item" data-s="voice" data-cap="Ninety bars, one for each call it held at once."><h3>A voice agent that picks up the phone</h3>
+          <p>I built and ran the proof of concept for a client’s AI calling agent. It replies in 0.63 seconds on average, speaks 7 languages, and held 90 calls at once without an error. I tested it on more than 400 simulated calls before the client signed off.</p>
+          <p class="with">Gemini Live, Vertex AI, at Highspring</p></article>
+        <article class="item" data-s="brain" data-cap="A slice through a brain, seen from above."><h3>Does the model see the patient, or the scanner?</h3>
+          <p>The same person should get the same answer on every MRI machine. I audited four brain models to see if they do. Cleaning up the scans first cut the spread in a person’s predicted age across scanners by 44 to 65%.</p>
+          <p class="with">Independent research, sole author, paper in preparation</p>
+          <a href="https://github.com/aarrraaaavvvvv/brain-mri-scanner-fingerprint">See the code</a></article>
+        <article class="item" data-s="loop" data-cap="Write a query, check the answer, improve, repeat."><h3>An SQL agent that marks its own homework</h3>
+          <p>It writes a query, runs it on a sample sales database and compares the result with the right answer. A wrong answer scores zero, a right one scores one, and it uses the score to rewrite its own instructions.</p>
+          <p class="with">Python, SQLite, Microsoft Agent Lightning</p>
+          <a href="https://github.com/aarrraaaavvvvv/self-healing-sql-agent">See the code</a></article>
+        <article class="item" data-s="rag" data-cap="The document in 89 pieces. The five in red are what it reads before answering."><h3>A chatbot that reads the fine print</h3>
+          <p>Ask it anything about eBay’s user agreement. It finds the five most relevant passages out of 89, answers only from those, and shows you where the answer came from.</p>
+          <p class="with">FAISS, MiniLM, Llama 3.3 70B, Streamlit</p>
+          <a href="https://github.com/aarrraaaavvvvv/rag-chatbot-amlgo-assignment">See the code</a></article>
+        <article class="item" data-s="pitch" data-cap="Every player gets a box and a number."><h3>Every player, every frame</h3>
+          <p>Give it a clip of a football match and it gives the clip back with each player boxed, numbered and followed from frame to frame.</p>
+          <p class="with">YOLOv8, DeepSORT, OpenCV</p>
+          <a href="https://github.com/aarrraaaavvvvv/Football-Player-Tracking">See the code</a></article>
+        <article class="item" data-s="moons" data-cap="The two moons: a classic test, because no straight line can separate them."><h3>A classifier made of two qubits</h3>
+          <p>A small, hands-on lab that trains a quantum circuit to tell two tangled groups of points apart. I made it so students can run a real quantum machine learning experiment, and wrote the guide that goes with it.</p>
+          <p class="with">Qiskit, scikit-learn</p>
+          <a href="https://github.com/aarrraaaavvvvv/Quantum-Machine-Learning-Starter">See the code</a></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{border-top:1px solid var(--line);padding-block:clamp(48px,7vw,96px)}
+.jobs{display:grid;margin-top:clamp(24px,3vw,44px)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 6vw;padding-block:26px;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.job h3,.papers h3{font-size:24px;line-height:1.2;font-weight:600}
+.job span{color:var(--soft);display:block;margin-top:6px}.job p{max-width:64ch}.job p+p{margin-top:10px}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="experience"><div class="wrap">
+  <h2>Where I’ve worked</h2>
+  <div class="jobs">
+    <div class="job"><div><h3>Highspring</h3><span>AI/ML Intern, Google Cloud team<br>Sep 2026 to now</span></div><div><p>I build and test AI agents for clients, and lead the AI side of technical calls. Besides the voice agent, I built and demoed an agent that screens resumes against a job description and explains its reasons.</p></div></div>
+    <div class="job"><div><h3>Saguna Consulting</h3><span>AI Associate<br>Jun to Aug 2026</span></div><div><p>I worked on an AI operations platform for restaurants, and tracked down why its answers weren’t backed by data: the numbers never reached the prompt.</p></div></div>
+    <div class="job"><div><h3>Accredian</h3><span>Data Science and AI Content Specialist Intern<br>Sep 2025 to Mar 2026</span></div><div><p>I automated the path from recorded lecture to learning platform, saving about 120 hours a week. I also built a question generator that cut document creation from 2 hours to 5 minutes.</p></div></div>
+    <div class="job"><div><h3>Chandigarh University</h3><span>B.E. Computer Science and Engineering<br>2021 to 2025</span></div><div><p>Both IEEE papers below date from these years.</p></div></div>
+  </div>
+</div></section>
+
+<style>
+.papers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 6vw}
+.papers ul{list-style:none;margin:clamp(20px,2.4vw,34px) 0 0;padding:0}
+.papers li{padding-block:18px;border-top:1px solid var(--line)}.papers li:first-child{border-top:0;padding-top:0}
+.papers li span{color:var(--soft);display:block;margin-top:6px;font-size:16px}
+.papers h3 a{text-decoration-color:var(--d0)}
+@media(max-width:760px){.papers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="papers"><div class="wrap papers">
+  <div><h2>Papers</h2><ul>
+    <li><h3><a href="https://ieeexplore.ieee.org/document/10973881">An AI-Powered Mental Health Assistant for Personalized and Adaptive Care</a></h3><span>Co-author, IEEE ICPIDS 2024</span></li>
+    <li><h3><a href="https://ieeexplore.ieee.org/document/10047300">An Optimized Ensemble Model for Early Breast Cancer Prediction</a></h3><span>Co-author, IEEE SMART 2022</span></li>
+  </ul></div>
+  <div><h2>Articles</h2><ul>
+    <li><h3><a href="https://medium.com/accredian/quantum-machine-learning-a-practical-path-for-students-researchers-and-educators-41332615a9f7">Quantum Machine Learning: A Practical Path for Students, Researchers and Educators</a></h3><span>Feb 2026</span></li>
+    <li><h3><a href="https://medium.com/accredian/neuromorphic-computing-how-brain-inspired-chips-are-revolutionizing-ai-in-2025-62660ed8a911">Neuromorphic Computing: How Brain-Inspired Chips Are Revolutionizing AI in 2025</a></h3><span>Feb 2026</span></li>
+    <li><h3><a href="https://medium.com/accredian/self-training-agents-how-agent-lightning-turns-ai-from-worker-to-learner-430469656480">Self-Training Agents: How Agent Lightning Turns AI from Worker to Learner</a></h3><span>Jan 2026</span></li>
+  </ul></div>
+</div></section>
+</main>
+
+<style>
+.end{position:relative;background:var(--band);color:#fff;overflow:clip;--d0:#7d7dff;--d1:#ff8c98;--d2:#86e2f2;--d3:#c9a2ff}
+.end canvas{position:absolute;inset:0;width:100%;height:100%}
+.end .wrap{position:relative;padding-block:clamp(72px,11vw,150px) 40px;pointer-events:none}.end a,.end button,.mail{pointer-events:auto}
+.end h2{display:table}.mail{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:26px}
+.mail a{font:600 clamp(22px,3.6vw,42px)/1.15 "STIX Two Text",Georgia,serif;overflow-wrap:anywhere}
+.end button:hover{background:#fff;color:#2a29cf}.end :focus-visible{outline-color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:clamp(60px,9vw,120px);font-weight:500}.links a{padding-block:10px}
+</style>
+<footer class="end" id="contact">
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>Say hello</h2>
+    <div class="mail"><a href="mailto:aaravsharma2710@gmail.com">aaravsharma2710@gmail.com</a><button type="button" id="copy">Copy email</button></div>
+    <div class="links"><a href="https://linkedin.com/in/aaravsharma2710">LinkedIn</a><a href="https://github.com/aarrraaaavvvvv">GitHub</a><a href="https://medium.com/@aaravsharma2710">Medium</a><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s), still=matchMedia('(prefers-reduced-motion:reduce)').matches, TAU=Math.PI*2;
+// Pictures are painted off-screen in four marker colours, then turned into dots of the matching palette colour.
+const K=['#0000ff','#ff0000','#00ff00','#ffff00'];
+const mixed=()=>{const r=Math.random();return r<.8?0:r<.88?1:r<.95?2:3};
+
+const pics={
+  voice(c,w,h){const n=90,g=w*.94/n;for(let i=0;i<n;i++){const t=i/(n-1);
+    const a=Math.pow(Math.sin(t*Math.PI),.6)*(.16+.84*Math.abs(Math.sin(t*17)*Math.cos(t*6.3+.6)))*(.72+.28*Math.sin(i*2.4));
+    const H=Math.max(g*1.6,h*.74*Math.abs(a));c.fillStyle=K[i%15==7?1:t>.36&&t<.62?2:0];c.fillRect(w*.03+i*g+g*.16,h/2-H/2,g*.68,H)}},
+  brain(c,w,h){const R=Math.min(w*.42,h*.47);c.translate(w/2,h/2);c.lineCap=c.lineJoin='round';
+    const ring=(k,wob,lw,col)=>{c.beginPath();for(let i=0;i<=300;i++){const t=i/300*TAU,r=R*k*(1+wob*Math.sin(t*19+Math.sin(t*3)*2)),x=r*.83*Math.sin(t),y=-r*Math.cos(t);i?c.lineTo(x,y):c.moveTo(x,y)}c.lineWidth=lw*R;c.strokeStyle=K[col];c.stroke()};
+    ring(1,0,.045,3);ring(.84,.035,.05,0);
+    c.strokeStyle=K[0];c.lineWidth=R*.034;
+    for(const s of[-1,1]){for(let j=0;j<13;j++){const t=.2+j/12*2.74,n=j%2?.5:.62;c.beginPath();
+        for(let q=0;q<=14;q++){const u=q/14,r=R*(.8-(.8-n)*u),a=t+.075*Math.sin(u*7+j*1.7);const x=s*r*.83*Math.sin(a),y=-r*Math.cos(a);q?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}
+      c.fillStyle=K[1];c.beginPath();c.moveTo(s*R*.05,-R*.05);c.bezierCurveTo(s*R*.06,-R*.34,s*R*.3,-R*.36,s*R*.2,-R*.2);c.bezierCurveTo(s*R*.13,-R*.08,s*R*.12,R*.06,s*R*.24,R*.24);c.bezierCurveTo(s*R*.2,R*.36,s*R*.04,R*.2,s*R*.05,-R*.05);c.fill()}
+    c.strokeStyle=K[2];c.lineWidth=R*.028;for(const[a,b]of[[-.78,-.42],[.42,.78]]){c.beginPath();c.moveTo(0,R*a);c.lineTo(0,R*b);c.stroke()}},
+  loop(c,w,h){const R=Math.min(w*.4,h*.42);c.translate(w/2,h/2);c.lineWidth=R*.1;
+    [[-.32,1.5,0],[1.78,3.6,2],[3.88,5.68,1]].forEach(([a,b,k])=>{c.strokeStyle=c.fillStyle=K[k];c.beginPath();c.arc(0,0,R*.9,a,b);c.stroke();
+      c.save();c.rotate(b);c.translate(R*.9,0);c.beginPath();c.moveTo(-R*.17,-R*.02);c.lineTo(R*.17,-R*.02);c.lineTo(0,R*.24);c.fill();c.restore()});
+    c.fillStyle=K[0];c.font=`700 ${R*.62}px "STIX Two Text",Georgia,serif`;c.textAlign='center';c.textBaseline='middle';c.fillText('SQL',0,R*.05)},
+  rag(c,w,h){const cols=w>h*1.1?12:9,rows=Math.ceil(89/cols),g=Math.min(w*.96/cols,h*.94/rows/.8),hot=[17,34,52,53,76],x0=(w-cols*g)/2,y0=(h-rows*g*.8)/2;
+    for(let i=0;i<89;i++){const x=x0+i%cols*g,y=y0+(i/cols|0)*g*.8,on=hot.includes(i);c.fillStyle=K[on?1:0];
+      if(on)c.fillRect(x+g*.09,y+g*.08,g*.82,g*.62);else for(let l=0;l<3;l++)c.fillRect(x+g*.12,y+g*(.13+l*.2),g*(l==2?.45:.74),g*.095)}},
+  pitch(c,w,h){const W=Math.min(w*.94,h*1.36),H=W*.66,x=(w-W)/2,y=(h-H)/2,q=W*.0085;c.lineWidth=q;c.strokeStyle=K[0];const box=(a,b,d,e)=>c.strokeRect(x+a*W,y+b*H,d*W,e*H);
+    box(0,0,1,1);box(0,.22,.15,.56);box(.85,.22,.15,.56);box(0,.38,.055,.24);box(.945,.38,.055,.24);
+    c.beginPath();c.moveTo(w/2,y);c.lineTo(w/2,y+H);c.stroke();c.beginPath();c.arc(w/2,h/2,H*.15,0,TAU);c.stroke();
+    const A=[[.04,.5],[.2,.16],[.18,.4],[.2,.64],[.22,.86],[.36,.26],[.34,.52],[.4,.78],[.56,.2],[.6,.46],[.55,.72]],B=[[.96,.5],[.8,.14],[.78,.38],[.8,.62],[.79,.87],[.66,.3],[.69,.62],[.67,.84],[.46,.36],[.44,.6],[.47,.1]];
+    [[A,1],[B,2]].forEach(([T,k])=>T.forEach(([a,b])=>{const X=x+a*W,Y=y+b*H,s=W*.021;c.clearRect(X-s*1.25,Y-s*1.9,s*2.5,s*3.8);c.strokeStyle=c.fillStyle=K[k];c.strokeRect(X-s,Y-s*1.6,s*2,s*3.2);c.beginPath();c.arc(X,Y-s*.75,s*.42,0,TAU);c.fill();c.fillRect(X-s*.42,Y-s*.2,s*.84,s*1.3)}))},
+  moons(w,h){const p=[],s=Math.min(w/3.5,h/2.3),n=()=>(Math.random()+Math.random()+Math.random()-1.5)*.26;
+    return N=>{for(let i=0;i<N;i++){const t=Math.random()*Math.PI,k=i&1,x=(k?1-Math.cos(t):Math.cos(t))+n(),y=(k?.5-Math.sin(t):Math.sin(t))+n();p.push([w/2+(x-.5)*s,h/2-(y-.25)*s,k])}return p}},
+};
+// Double-slit pattern: bright bands with dark gaps, strongest in the middle.
+const fringes=(w,h,no=[])=>N=>{const p=[],B=w<700?9:15;while(p.length<N){const u=Math.random()*2-1,e=1-.62*u*u;const X=(u+1)/2*w,Y=Math.random()*h;if(Math.random()<e*Math.cos(u*B*Math.PI/2)**4&&!no.some(b=>X>b[0]&&X<b[2]&&Y>b[1]&&Y<b[3]))p.push([X,Y,[0,2,0,3,0,1][Math.abs(Math.round(u*B/2))%6]])}return p};
+
+function sample(w,h,N,paint,mix){
+  const o=document.createElement('canvas');o.width=w;o.height=h;const c=o.getContext('2d',{willReadFrequently:true});paint(c,w,h);
+  const d=c.getImageData(0,0,o.width,o.height).data,W=o.width,Hh=o.height;let area=0;for(let i=3;i<d.length;i+=16)if(d[i]>120)area+=4;
+  const s=Math.max(1.6,Math.sqrt(area/N)),p=[];
+  for(let y=s/2;y<Hh;y+=s)for(let x=s/2;x<W;x+=s){const X=Math.min(W-1,x+(Math.random()-.5)*s*.5),Y=Math.min(Hh-1,y+(Math.random()-.5)*s*.5),i=((Y|0)*W+(X|0))*4;
+    if(d[i+3]>120)p.push([X,Y,mix?mixed():d[i]>128?(d[i+1]>128?3:1):d[i+1]>128?2:0])}
+  return{p,r:Math.max(.9,s*.4)}}
+
+class Field{
+  constructor(cv,N,shape){Object.assign(this,{cv,N,shape,x:cv.getContext('2d'),dots:[],mx:-1e4,my:-1e4,seen:false,raf:0,first:true});
+    this.ro=new ResizeObserver(()=>this.size());this.ro.observe(cv);
+    this.io=new IntersectionObserver(e=>{this.seen=e[0].isIntersecting;this.go()});this.io.observe(cv);
+    const host=cv.parentElement;if(!still){host.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();this.mx=e.clientX-b.left;this.my=e.clientY-b.top;this.go()});
+    for(const t of['pointerleave','pointerup','pointercancel'])host.addEventListener(t,e=>{if(t!='pointerup'||e.pointerType!='mouse'){this.mx=-1e4;this.go()}})}}
+  ink(){const s=getComputedStyle(this.cv),t=document.createElement('i');this.cv.after(t);this.col=[0,1,2,3].map(i=>{t.style.color=`var(--d${i})`;return getComputedStyle(t).color});t.remove()}
+  size(){const w=this.cv.clientWidth,h=this.cv.clientHeight;if(!w||!h||(w==this.w&&h==this.h))return;const q=Math.min(2,devicePixelRatio||1);this.w=w;this.h=h;this.cv.width=w*q;this.cv.height=h*q;this.x.setTransform(q,0,0,q,0,0);this.ink();this.set(this.shape)}
+  set(shape){this.shape=shape;if(!this.w)return;const n=this.w<700?Math.round(this.N*.55):this.N;let{p,r}=shape(this.w,this.h,n);
+    // Neighbours travel together, so a change moves across the picture like a front.
+    const key=a=>a[0]+Math.random()*this.w*.3;p=p.map(a=>[key(a),a]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);
+    const D=this.dots.sort((a,b)=>a.x-b.x);
+    while(D.length<p.length){const f=D.length&&!this.first?D[Math.random()*D.length|0]:null;D.push({x:f?f.x:Math.random()*this.w,y:f?f.y:Math.random()*this.h,vx:0,vy:0,k:0})}
+    if(D.length>p.length){const keep=p.length/D.length;let a=0;this.dots=D.filter(()=>{a+=keep;if(a>=1-1e-9){a-=1;return true}return false}).slice(0,p.length);while(this.dots.length<p.length)this.dots.push({x:0,y:0,vx:0,vy:0,k:0})}
+    this.dots.forEach((d,i)=>{d.tx=p[i][0];d.ty=p[i][1];d.k=p[i][2];d.e=.028+Math.random()*.05;if(still){d.x=d.tx;d.y=d.ty}});
+    this.R=this.r&&!this.first?this.r:r;this.r=r;this.first=false;this.go()}
+  go(){if(!this.raf&&this.seen&&this.dots.length)this.raf=requestAnimationFrame(()=>this.step())}
+  step(){this.raf=0;let move=0;const{mx,my}=this,Q=Math.min(110,this.w*.13),Q2=Q*Q;
+    this.R+=(this.r-this.R)*.1;
+    for(const d of this.dots){const ax=(d.tx-d.x)*d.e,ay=(d.ty-d.y)*d.e;d.vx=(d.vx+ax)*.76;d.vy=(d.vy+ay)*.76;
+      const X=d.x-mx,Y=d.y-my,q=X*X+Y*Y;if(q<Q2){const f=Math.sqrt(q)||1,g=(1-f/Q)*3.4;d.vx+=X/f*g;d.vy+=Y/f*g}
+      d.x+=d.vx;d.y+=d.vy;move=Math.max(move,Math.abs(d.vx)+Math.abs(d.vy))}
+    this.paint();if(move>.04)this.go()}
+  paint(){const c=this.x,r=this.R;c.clearRect(0,0,this.w,this.h);for(let k=0;k<4;k++){c.fillStyle=this.col[k];c.beginPath();for(const d of this.dots)if(d.k==k){c.moveTo(d.x+r,d.y);c.arc(d.x,d.y,r,0,TAU)}c.fill()}}
+}
+
+const name=(w,h,N)=>{const H=$('.hero').getBoundingClientRect(),f=getComputedStyle($('h1'));
+  return sample(w,h,N,c=>{c.font=`${f.fontWeight} ${f.fontSize} ${f.fontFamily}`;if('letterSpacing'in c)c.letterSpacing=f.letterSpacing;
+    document.querySelectorAll('h1 span').forEach(s=>{const r=s.getBoundingClientRect(),m=c.measureText(s.textContent),a=m.fontBoundingBoxAscent,b=m.fontBoundingBoxDescent;c.fillText(s.textContent,r.left-H.left,r.top-H.top+(r.height-a-b)/2+a)})},true)};
+// The wave leaves clear space around every piece of text in its band.
+const wave=(box,text)=>(w,h,N)=>{const o=$(box).getBoundingClientRect(),no=[...document.querySelectorAll(text)].map(e=>{const b=e.getBoundingClientRect();return[b.left-o.left-14,b.top-o.top-8,b.right-o.left+14,b.bottom-o.top+8]});return{p:fringes(w,h,no)(N),r:w<700?1.3:1.7}};
+const heroWave=wave('.hero','nav a,.lead,#look,#say'),endWave=wave('.end','.end h2,.end a,.end button');
+const pic=k=>(w,h,N)=>k=='moons'?{p:pics.moons(w,h)(N*.55|0),r:w<500?1.8:2.5}:sample(w,h,N,pics[k]);
+
+const start=()=>{
+  document.body.classList.add('on');
+  const sky=new Field($('#sky'),7000,name),stage=new Field($('#stage'),4600,pic('voice')),end=new Field($('#wave'),3000,endWave),all=[sky,stage,end];
+  const b=$('#look'),say=$('#say'),s0=say.textContent;let away=false;b.hidden=false;
+  const see=v=>{away=v;b.textContent=v?'Look back':'Look away';say.textContent=v?'Nobody is looking, so the particles spread into a wave. This is the double-slit pattern.':s0;sky.set(v?heroWave:name)};
+  b.onclick=()=>see(!away);
+  // Leave the tab and the name comes apart; you catch it pulling itself together when you return.
+  document.addEventListener('visibilitychange',()=>{if(still||away)return;if(document.hidden){const w=heroWave(sky.w,sky.h,sky.dots.length).p;sky.dots.forEach((d,i)=>{d.x=w[i][0];d.y=w[i][1];d.vx=d.vy=0})}else sky.go()});
+  const items=[...document.querySelectorAll('.item')],cap=$('#cap');let cur='voice',tick=0;
+  const pick=()=>{tick=0;const y=innerHeight*(innerWidth>760?.5:.68);let best=items[0],m=1e9;for(const i of items){const r=i.getBoundingClientRect(),q=y<r.top?r.top-y:y>r.bottom?y-r.bottom:0;if(q<m){m=q;best=i}}
+    if(best.dataset.s!=cur){cur=best.dataset.s;stage.set(pic(cur));cap.textContent=best.dataset.cap}};
+  addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(pick)},{passive:true});pick();
+  const theme=()=>all.forEach(f=>{if(f.w){f.ink();f.paint()}});
+  const mo=new MutationObserver(theme);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',theme);
+};
+const t=$('#copy');t.onclick=async()=>{try{await navigator.clipboard.writeText('aaravsharma2710@gmail.com');t.textContent='Copied'}catch{t.textContent='Select the address to copy it'}setTimeout(()=>t.textContent='Copy email',2200)};
+Promise.race([document.fonts.load('700 100px "STIX Two Text"').then(()=>document.fonts.ready),new Promise(r=>setTimeout(r,2500))]).then(start,start);
+}
+</script>
+</body>
+</html>
